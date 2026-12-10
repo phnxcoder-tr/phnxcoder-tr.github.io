@@ -1,7 +1,7 @@
 // === PERSONAL LINKS: update these two values before publishing ===
 const SITE_CONFIG = {
   discordInvite: "https://discord.gg/aSVNeeAkpQ", // Example: "https://discord.gg/your-invite"
-  email: ""          // Example: "you@example.com"
+  email: "phnxcode@proton.me"          // Example: "you@example.com"
 };
 
 document.getElementById("year").textContent = new Date().getFullYear();
